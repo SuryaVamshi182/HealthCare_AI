@@ -1,0 +1,52 @@
+[
+  {
+    "resourceType": "Appointment",
+    "appointmentId": "APT-001",
+    "patientId": "PAT-001",
+    "department": "Primary Care",
+    "provider": "Dr. Avery Sample",
+    "dateTime": "2026-12-03T09:00:00-06:00",
+    "location": "Northfield General Hospital, Main Campus, Suite 210",
+    "status": "scheduled"
+  },
+  {
+    "resourceType": "Appointment",
+    "appointmentId": "APT-002",
+    "patientId": "PAT-001",
+    "department": "Cardiology",
+    "provider": "Dr. Jamie Fiction",
+    "dateTime": "2026-12-10T14:30:00-06:00",
+    "location": "Northfield General Hospital, Specialty Clinic, Suite 315",
+    "status": "scheduled"
+  },
+  {
+    "resourceType": "Appointment",
+    "appointmentId": "APT-003",
+    "patientId": "PAT-002",
+    "department": "Primary Care",
+    "provider": "Dr. Morgan Fiction",
+    "dateTime": "2026-12-05T10:15:00-06:00",
+    "location": "Northfield General Hospital, Main Campus, Suite 210",
+    "status": "confirmed"
+  },
+  {
+    "resourceType": "Appointment",
+    "appointmentId": "APT-004",
+    "patientId": "PAT-003",
+    "department": "Dermatology",
+    "provider": "Dr. Alex Sample",
+    "dateTime": "2026-12-08T11:00:00-06:00",
+    "location": "Northfield General Hospital, Specialty Clinic, Suite 320",
+    "status": "scheduled"
+  },
+  {
+    "resourceType": "Appointment",
+    "appointmentId": "APT-005",
+    "patientId": "PAT-002",
+    "department": "Radiology",
+    "provider": "Dr. Casey Demo",
+    "dateTime": "2026-12-15T08:45:00-06:00",
+    "location": "Northfield General Hospital, Imaging Center",
+    "status": "confirmed"
+  }
+]
